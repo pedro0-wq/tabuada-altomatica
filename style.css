@@ -1,0 +1,18 @@
+.container{
+text-align: center;
+background-color: purple;
+height: 100vh;
+
+}
+body{
+    background-color: rgb(5, 121, 203);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.laterais{
+    background-color: aqua;
+width: 300px;
+height: 100vh;;
+
+}

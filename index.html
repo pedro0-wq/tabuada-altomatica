@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>tabuada de qualquer numero!!!!!!!!!!!!!!!</h2>
+        <p>digite um numero</p> <input type="number" id="num">
+        <button  onclick="executar()">clique para gerar a tabuada</button>
+        <div id="resultado"></div>
+    </div>
+    <div class="laterais">
+        <p>A tabuada é uma das bases mais
+             importantes do aprendizado da matemática,
+ pois ajuda a desenvolver o raciocínio lógico e a agilidade no cálculo mental.
+  Desde os primeiros anos escolares, ela é utilizada para que os estudantes compreendam 
+melhor as operações de multiplicação e divisão, facilitando a resolução de problemas mais
+ complexos no futuro. Ao dominar a tabuada, o aluno ganha mais segurança e confiança ao
+  lidar com números no dia a dia.</p>
+  <p>
+    Além disso, a tabuada tem grande importância prática na vida cotidiana.
+     Situações simples, como calcular preços no mercado, dividir contas ou
+      estimar quantidades, tornam-se mais fáceis quando se conhece bem as 
+      multiplicações básicas. Esse conhecimento evita a dependência consta
+      nte de calculadoras e melhora a autonomia nas tarefas que envolvem matemática.
+  </p>
+  
+    </div>
+</body>
+<script>
+    function executar(){
+    const n = parseInt(document.getElementById("num").value);
+    let html = "";
+    for(let i = 1; i<=10; i++){
+        html += n +"X" + i + "=" +(n*i) + "<br>"
+    }
+    document.getElementById("resultado").innerHTML=html;
+    }
+</script>
+</html>
